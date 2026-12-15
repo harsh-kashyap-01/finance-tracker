@@ -1,0 +1,63 @@
+
+.container{
+    box-shadow: 0px 0px 10px 1px rgba(0, 0, 0, 0.5);
+    width: 20%;
+    height: 60vh;
+    position: absolute;
+    left: 90vh;
+    top: 15vh;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    z-index: 50;
+    background-color: var(--bg-page);
+}
+
+.container input{
+    background-color: var(--bg-page);
+    color: var(--menu-text);
+    border: none;
+    border-bottom: solid rgba(0, 0, 0, 0.37) 0.1px;
+    height: 6vh;
+    width: 80%;
+    position: relative;
+    top: 10vh;
+}
+.container input:focus{
+    outline: none;
+    border-bottom: solid rgb(0, 0, 0) 0.1px;
+}
+
+.container button{
+    border: none;
+    background-color: rgba(150, 255, 150, 0.815);
+    width: 50%;
+    height: 5vh;
+    border-radius: 5px;
+    position: relative;
+    top: 15vh;
+    box-shadow: 2px 3px 1px 1px rgba(0, 0, 0, 0.555);
+
+}
+.container button:hover{
+    background-color: rgba(122, 252, 122, 0.815);
+    
+}
+.container button:active{
+    box-shadow: 1px 2px 1px 1px rgba(0, 0, 0, 0.678);
+    height: 4.9vh;
+}
+
+.container h1{
+    position: relative;
+    top: 5vh;
+}
+
+.container p{
+    color: red;
+    position: relative;
+    top: 10vh;
+    margin: 0px;
+}

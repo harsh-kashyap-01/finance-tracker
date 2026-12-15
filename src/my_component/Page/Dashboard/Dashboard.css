@@ -1,0 +1,105 @@
+.dashboard_container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 4vh auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Top 3 Summary Cards */
+.summary_cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.summary_card {
+  background-color: var(--menu-bg);
+  color: var(--menu-text);
+  box-shadow: 0 10px 30px var(--menu-shadow);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Subtle accent highlight for Net Worth */
+.net_worth_card {
+  border-left: 4px solid #10b981;
+}
+
+.card_label {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.card_amount {
+  font-size: 1.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bottom Split Grid */
+.dashboard_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.dashboard_section {
+  background-color: var(--menu-bg);
+  color: var(--menu-text);
+  box-shadow: 0 10px 30px var(--menu-shadow);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.data_list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.data_item {
+  background-color: var(--menu-btn-bg);
+  padding: 12px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item_title {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.item_sub {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.item_amount {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.income_text {
+  color: #10b981;
+}
+
+.expense_text {
+  color: #ef4444;
+}
+
+.empty_msg {
+  opacity: 0.6;
+  font-size: 0.95rem;
+}

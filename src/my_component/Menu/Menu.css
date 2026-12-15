@@ -14,6 +14,7 @@
   padding-top: 5px;
   animation: menu_slide 0.2s ease-out forwards;
   transition: background-color 0.2s ease;
+  z-index: 100;
 }
 
 .menu button {

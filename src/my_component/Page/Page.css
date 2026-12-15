@@ -1,0 +1,9 @@
+
+.page{
+    width: 80%;
+    height: 85vh;
+    position: relative;
+    left: 40vh;
+    padding: 10px;
+    display: grid;
+}
