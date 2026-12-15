@@ -1,0 +1,25 @@
+header {
+  width: 98%; /* Gives a slight gap on left/right so the rounded 50px pill shape is visible */
+  margin: 0.5vh auto 0 auto; /* Centers the floating pill header cleanly */
+  height: 10vh;
+}
+
+.main_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  box-shadow: 0px 0px 5px 1px var(--menu-shadow);
+  border-radius: 50px;
+  padding-left: 20px;
+  padding-right: 20px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.header_right_side button {
+  border: none;
+  background-color: transparent;
+  color: var(--header-text); /* Ensures the Font Awesome icon turns white in dark mode! */
+  cursor: pointer;
+}
